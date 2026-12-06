@@ -1,0 +1,7 @@
+{
+  "dependencies": {
+    "dotenv": "^18.0.10",
+    "msnodesqlv8": "^6.3.0",
+    "mssql": "^12.8.4"
+  }
+}
